@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: black;
+}
+
+.clock {
+    background: white;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    position: relative;
+}
+
+.number {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+}
+
+.n12{transform: translate(-50%, -50%) translateY(-160px) rotate(0deg);}
+.n6{transform: translate(-50%, -50%) translateY(160px) rotate(0deg);}
+.n3{transform: translate(-50%, -50%) translateX(160px) rotate(0deg);}
+.n9{transform: translate(-50%, -50%) translateX(-160px) rotate(0deg);}
+.n1{transform: translate(-50%, -50%) rotate(30deg) translateY(-160px) rotate(-30deg);}
+.n2{transform: translate(-50%, -50%) rotate(60deg) translateY(-160px) rotate(-60deg);}
+.n4{transform: translate(-50%, -50%) rotate(120deg) translateY(-160px) rotate(-120deg);}
+.n5{transform: translate(-50%, -50%) rotate(150deg) translateY(-160px) rotate(-150deg);}
+.n7{transform: translate(-50%, -50%) rotate(210deg) translateY(-160px) rotate(-210deg);}
+.n8{transform: translate(-50%, -50%) rotate(240deg) translateY(-160px) rotate(-240deg);}
+.n10{transform: translate(-50%, -50%) rotate(300deg) translateY(-160px) rotate(-300deg);}
+.n11{transform: translate(-50%, -50%) rotate(330deg) translateY(-160px) rotate(-330deg);}
+
+.hand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 10px;
+    transform-origin: bottom center;
+    transform: translate(-50%,-100%);
+
+}
+
+.second {
+    width: 2px;
+    height: 120px;
+    background: red;
+    z-index: 5;
+    
+}
+
+.minute {
+    width: 4px;
+    height: 100px;
+    background: black;
+    z-index: 5;
+    
+}
+
+.hour {
+    width: 7px;
+    height: 80px;
+    background: black;
+    z-index: 5;
+}
+
+.circle {
+    width: 15px;
+    height: 15px;
+    background: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+    z-index: 10;
+    transform: translate(-50%,-80%)
+}
